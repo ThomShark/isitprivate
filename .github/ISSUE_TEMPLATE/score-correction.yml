@@ -1,0 +1,75 @@
+name: Score correction
+description: Think a score on isitprivate.ai is wrong? Tell us which one and show the source.
+title: "[Score] <product>: <column>"
+labels: ["score correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every score has to rest on a public source, so a correction needs one too. You can also send a pull request that changes `data/landscape.json`; see the README.
+  - type: input
+    id: product
+    attributes:
+      label: Setup
+      description: The setup as the table names it, with its mode if it has one.
+      placeholder: Venice (E2EE mode)
+    validations:
+      required: true
+  - type: dropdown
+    id: column
+    attributes:
+      label: Column
+      options:
+        - Identity
+        - No PII to use
+        - Payment
+        - Prompt secrecy
+        - IP/Prompt split
+        - Local history
+        - Hardware attested
+        - Open code
+        - Anyone can serve
+        - Hard to kill
+        - Client routing
+        - More than one (say which below)
+    validations:
+      required: true
+  - type: dropdown
+    id: score
+    attributes:
+      label: The score you'd give
+      description: Each column's rubric says what each score means. Click the column's heading on the site to see it.
+      options:
+        - "0"
+        - "1"
+        - "2"
+        - "3"
+        - "4"
+        - "5"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What the current reason gets wrong, or what has changed since the setup was checked.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Public links that show it, such as docs, source code, a policy or an audit. One per line.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Do you work on or for this product?
+      description: That's fine either way. We'd just like to know.
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: false
