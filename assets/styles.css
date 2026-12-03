@@ -95,6 +95,9 @@ button{font:inherit;color:inherit}
 :root[data-theme] .themebtn{display:grid}
 .themebtn:hover{color:var(--fg);background:var(--muted)}
 .themebtn svg{width:18px;height:18px}
+.ghlink{display:grid;flex:none;width:36px;height:36px;margin:-4px -8px;border-radius:9999px;color:var(--mfg);place-items:center;transition:color .15s var(--ease),background-color .15s var(--ease)}
+.ghlink:hover{color:var(--fg);background:var(--muted)}
+.ghlink svg{width:18px;height:18px}
 .themebtn .i-moon,:root[data-theme="light"] .themebtn .i-sun{display:none}
 :root[data-theme="light"] .themebtn .i-moon{display:block}
 .nav a{text-decoration:none;font-size:14.5px;font-weight:500;color:var(--mfg);padding:8px 12px;border-radius:9999px;transition:color .15s var(--ease),background-color .15s var(--ease)}
@@ -345,7 +348,7 @@ button{font:inherit;color:inherit}
   /* The nav gets its own full-width row, scrolling sideways if it ever outgrows it */
   :root{--headh:84px}
   .top-in{flex-wrap:wrap;align-content:center;row-gap:2px}
-  .themebtn{margin-left:auto}
+  .ghlink{margin-left:auto}
   .nav{order:1;width:calc(100% + 2 * var(--gutter));margin-inline:calc(-1 * var(--gutter));padding-inline:calc(var(--gutter) - 10px);gap:2px;overflow-x:auto;scrollbar-width:none}
   .nav::-webkit-scrollbar{display:none}
   .nav a{flex:none;padding:8px 10px}
