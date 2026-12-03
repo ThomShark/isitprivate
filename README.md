@@ -63,8 +63,4 @@ The data and the site's writing are CC BY 4.0; the code is MIT. See [LICENSE](LI
 
 ## Deploy
 
-Vercel, as a static project: no framework, no build command, repo root as the output directory. Domain: isitprivate.ai.
-
-## Before launch
-
-- [ ] Submit `https://isitprivate.ai/sitemap.xml` in Google Search Console and Bing Webmaster Tools. Bing's index feeds ChatGPT search and Copilot.
+Vercel, as a static project: no framework, no build command, repo root as the output directory. Domain: isitprivate.ai. The sitemap is submitted in Google Search Console and Bing Webmaster Tools.
