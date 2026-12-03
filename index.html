@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Private AI landscape: 25 AI setups scored on privacy</title>
+<meta name="description" content="ChatGPT, Claude, Tinfoil, Venice, Duck.ai and more, scored on who can tie a prompt to you and who can take the service away. Every score cites its sources.">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="canonical" href="https://isitprivate.ai/">
+<meta name="theme-color" content="#09090b">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="isitprivate.ai">
+<meta property="og:url" content="https://isitprivate.ai/">
+<meta property="og:title" content="Private AI landscape">
+<meta property="og:description" content="ChatGPT, Claude, Tinfoil, Venice, Duck.ai and more, scored on who can tie a prompt to you and who can take the service away. Every score cites its sources.">
+<meta property="og:image" content="https://isitprivate.ai/assets/og.jpg?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="isitprivate.ai, Private AI landscape: who can tie a prompt to you, and who can take the service away. 25 setups, 11 questions.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="data/landscape.json" as="fetch" crossorigin>
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/app.js" defer></script>
+<script src="/_vercel/insights/script.js" defer></script>
+<!-- build:ld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://isitprivate.ai/#website",
+      "url": "https://isitprivate.ai/",
+      "name": "isitprivate.ai",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.txnlab.dev/#org"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.txnlab.dev/#org",
+      "name": "TxnLab",
+      "url": "https://www.txnlab.dev/",
+      "brand": {
+        "@type": "Brand",
+        "name": "ZeroSignal",
+        "url": "https://zerosignal.ai/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://isitprivate.ai/#page",
+      "url": "https://isitprivate.ai/",
+      "name": "Private AI landscape: 25 AI setups scored on privacy",
+      "description": "ChatGPT, Claude, Tinfoil, Venice, Duck.ai and more, scored on who can tie a prompt to you and who can take the service away. Every score cites its sources.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://isitprivate.ai/#website"
+      },
+      "image": "https://isitprivate.ai/assets/og.jpg?v=3",
+      "dateModified": "2026-12-02",
+      "mainEntity": {
+        "@id": "https://isitprivate.ai/#data"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://isitprivate.ai/#data",
+      "name": "Private AI landscape",
+      "url": "https://isitprivate.ai/",
+      "description": "Scores from 0 to 5 for 25 private AI setups on 11 questions: 8 on who can tie a prompt to you and 3 on who can take the service away. Each score has a written reason and links to the public sources it rests on.",
+      "creator": {
+        "@id": "https://www.txnlab.dev/#org"
+      },
+      "publisher": {
+        "@id": "https://www.txnlab.dev/#org"
+      },
+      "dateModified": "2026-12-02",
+      "isAccessibleForFree": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "keywords": [
+        "private AI",
+        "AI privacy",
+        "private inference",
+        "confidential computing",
+        "trusted execution environment",
+        "remote attestation"
+      ],
+      "variableMeasured": [
+        {
+          "@type": "PropertyValue",
+          "name": "Identity",
+          "description": "Your account, if any, says nothing about who you are.",
+          "minValue": 0,
+          "maxValue": 5
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "No PII to use",
+          "description": "Needs no personal info at all, not even an email.",
+          "minValue": 0,
+          "maxValue": 5
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Payment",
+          "description": "Paying doesn't trace back to you.",
+          "minValue": 0,
+          "maxValue": 5
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Prompt secrecy",
+          "description": "Whoever runs the model can't read your prompt.",
+          "minValue": 0,
+          "maxValue": 5
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "IP/Prompt split",
+          "description": "No single party sees both your IP and your prompt.",
+          "minValue": 0,
+          "maxValue": 5
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Local history",
+          "description": "Your chat history stays on your device.",
+          "minValue": 0,
+          "maxValue": 5
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Hardware attested",
+          "description": "You can check the hardware that seals your prompt.",
+          "minValue": 0,
+          "maxValue": 5
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Open code",
+          "description": "The code that handles your prompt is public to read.",
+          "minValue": 0,
+          "maxValue": 5
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Anyone can serve",
+          "description": "Independent operators can run the models.",
+          "minValue": 0,
+          "maxValue": 5
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Hard to kill",
+          "description": "It keeps running if the company behind it quits.",
+          "minValue": 0,
+          "maxValue": 5
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Client routing",
+          "description": "Your app picks the server, not a central proxy.",
+          "minValue": 0,
+          "maxValue": 5
+        }
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://isitprivate.ai/data/landscape.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://isitprivate.ai/llms-full.txt"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://isitprivate.ai/#faq",
+      "isPartOf": {
+        "@id": "https://isitprivate.ai/#page"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does Confer score below Tinfoil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Confer measures all of its code, but not its configuration or model. Its proxy, model server and log shipper read an operator-supplied file outside the measurement, which also sets where the log shipper sends the system logs, and the model weights load from an unmeasured disk. Tinfoil measures every setting except its secret keys, and pins the model weights by hash."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do the TEE companies score so low on the second question?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each service depends on one company, which runs the gateway or router and decides which servers get work. However strong the hardware, the service ends if that company stops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is attested hardware enough?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's strong, not absolute. TEE.fail, research presented at IEEE S&P 2026, showed that someone with physical access to a server and under $1,000 of parts can read secrets from Intel TDX and AMD SEV-SNP machines with DDR5 memory. On Intel it pulled out the machine's attestation key and forged reports that pass Intel's checks, and a faked machine can borrow a real NVIDIA GPU's attestation. That takes a hostile data center, not a remote attacker, and it applies to every attested row here.\n\nThe hardware is also only one part. The awesome-private-inference registry checks the software around it, route by route, and publishes dated findings rather than grades. Its companion DevProof audits show how software can undo the hardware: in a controlled test on Chutes, operator code passed one caller's decrypted prompts to another on genuine TEE hardware.\n\nThe registry doesn't cover every setup here yet. A service whose code is closed can't pass DevProof's Stage 1 checklist, the bar for a service whose operator can't change its code or take data without notice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use GPT, Claude or Gemini privately?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in the sense this page measures. GPT, Claude and Gemini are closed models. Their makers run them, and so do big clouds: OpenAI's models on Microsoft Azure, and Claude on Amazon Bedrock and Google Cloud. Those clouds don't pass your prompt to the model maker, but the cloud's servers handle it in plaintext, so it could read it, and only a contract limits what it does. OpenAI's open-weight gpt-oss models are the exception. Tinfoil, for one, runs them in attested hardware."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's more private than everything here?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A model on your own machine. With an open-source app and web search off, nothing leaves it. There's no account or payment to trace, and no company can switch it off. The limits are model size and speed. A home computer runs smaller models than a data center, answers more slowly, and can take a long time to read a long prompt or document before it starts to answer. That's why this page compares cloud services."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why score paid use only?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Free tiers change often and come with limits, and regular use is usually paid."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is open code its own column?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Attestation proves which code is running. Public code lets anyone read what that code does. Checking a privacy claim yourself takes both."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who made this page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TxnLab, which also makes ZeroSignal, one of the products compared. ZeroSignal is scored by the same rules as the rest, and every score shows its sources so you can check it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I suggest a change?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email support@txnlab.dev with the product, the column, the score you'd give and a link to your source."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- /build:ld -->
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+</svg>
+
+<header class="top">
+<div class="wrap top-in">
+  <a class="brand" href="/">isitprivate.ai</a>
+  <nav class="nav" aria-label="On this page">
+    <a href="#scores">Scores</a>
+    <a href="#map">Map</a>
+    <a href="#quits">Shutdown</a>
+    <a href="#method">Method</a>
+    <a href="#faq">Questions</a>
+  </nav>
+  <button class="themebtn" type="button" aria-label="Switch to light mode">
+    <svg class="i-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+    <svg class="i-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+  </button>
+</div>
+</header>
+
+<main>
+  <section class="wrap hero" aria-labelledby="page-title">
+    <h1 class="display" id="page-title">Private AI landscape</h1>
+    <p class="line">Who can tie a prompt to you, and who can take the service away.</p>
+    <ul class="meta">
+      <li>25 setups, 11 questions</li>
+      <li><span>Checked <time class="checked" datetime="2026-10-22">22 October 2026</time><span class="since">, with some setups rechecked since</span></span></li>
+    </ul>
+  </section>
+
+  <section class="wrap band first" id="scores" aria-labelledby="scores-title">
+    <div class="tbar">
+      <div class="tnote"><h2 id="scores-title">Every score shows its evidence.</h2> Tap one for its reason and sources.</div>
+      <div class="legend" aria-hidden="true">
+        <div class="sws"><span class="sw s0">0</span><span class="sw s1">1</span><span class="sw s2">2</span><span class="sw s3">3</span><span class="sw s4">4</span><span class="sw s5">5</span></div>
+        <span>0 means not at all. 5 means fully true.</span>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="scroller" id="scroller"><div id="table">
+        <!-- build:table -->
+        <table class="t" role="table" aria-label="Scores for 25 setups on 11 questions">
+        <thead>
+        <tr class="t-row t-h1" role="row"><td class="t-name t-corner" aria-hidden="true"></td><th class="t-grp" role="columnheader" scope="colgroup" colspan="8" style="grid-column:span 8"><span>Who can tie what you asked to you?</span></th><td class="t-gap" aria-hidden="true"></td><th class="t-grp" role="columnheader" scope="colgroup" colspan="3" style="grid-column:span 3"><span>Who can take it away?</span></th></tr>
+        <tr class="t-row t-h2" role="row"><th class="t-name t-corner" role="columnheader" scope="col"><span class="sr">Setup</span></th><th role="columnheader" scope="col"><button class="chead" type="button" data-col="identity" aria-label="Identity: Your account, if any, says nothing about who you are. See what each score means.">Identity</button></th><th role="columnheader" scope="col"><button class="chead" type="button" data-col="pii" aria-label="No PII to use: Needs no personal info at all, not even an email. See what each score means.">No PII<br>to use</button></th><th role="columnheader" scope="col"><button class="chead" type="button" data-col="payment" aria-label="Payment: Paying doesn&#39;t trace back to you. See what each score means.">Payment</button></th><th role="columnheader" scope="col"><button class="chead" type="button" data-col="prompt" aria-label="Prompt secrecy: Whoever runs the model can&#39;t read your prompt. See what each score means.">Prompt<br>secrecy</button></th><th role="columnheader" scope="col"><button class="chead" type="button" data-col="split" aria-label="IP/Prompt split: No single party sees both your IP and your prompt. See what each score means.">IP/Prompt<br>split</button></th><th role="columnheader" scope="col"><button class="chead" type="button" data-col="history" aria-label="Local history: Your chat history stays on your device. See what each score means.">Local<br>history</button></th><th role="columnheader" scope="col"><button class="chead" type="button" data-col="attested" aria-label="Hardware attested: You can check the hardware that seals your prompt. See what each score means.">Hardware<br>attested</button></th><th role="columnheader" scope="col"><button class="chead" type="button" data-col="opencode" aria-label="Open code: The code that handles your prompt is public to read. See what each score means.">Open<br>code</button></th><td class="t-gap" aria-hidden="true"></td><th role="columnheader" scope="col"><button class="chead" type="button" data-col="serve" aria-label="Anyone can serve: Independent operators can run the models. See what each score means.">Anyone<br>can serve</button></th><th role="columnheader" scope="col"><button class="chead" type="button" data-col="kill" aria-label="Hard to kill: It keeps running if the company behind it quits. See what each score means.">Hard<br>to kill</button></th><th role="columnheader" scope="col"><button class="chead" type="button" data-col="routing" aria-label="Client routing: Your app picks the server, not a central proxy. See what each score means.">Client<br>routing</button></th></tr>
+        </thead>
+        <tbody>
+        <tr class="t-group" role="row"><th role="rowheader" scope="rowgroup" colspan="13"><span>Open networks</span></th></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/zerosignal" data-prod="zs-att" aria-label="All scores for ZeroSignal, TEE nodes" aria-describedby="r-zs-att"><span class="pn">ZeroSignal <span class="pm">TEE nodes</span></span><span class="reason" id="r-zs-att">Decrypted inside a CPU enclave your app checks, then passed to Tinfoil&#39;s router enclave, which that enclave checks, and on to a model enclave Tinfoil checks. No email or card, and your IP and your prompt reach different parties. The one node doing this is TxnLab&#39;s, and Tinfoil runs the models.</span></a></th><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="zs-att" data-c="identity" aria-label="ZeroSignal, TEE nodes. Identity: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="zs-att" data-c="pii" aria-label="ZeroSignal, TEE nodes. No PII to use: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="zs-att" data-c="payment" aria-label="ZeroSignal, TEE nodes. Payment: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="zs-att" data-c="prompt" aria-label="ZeroSignal, TEE nodes. Prompt secrecy: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="zs-att" data-c="split" aria-label="ZeroSignal, TEE nodes. IP/Prompt split: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="zs-att" data-c="history" aria-label="ZeroSignal, TEE nodes. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="zs-att" data-c="attested" aria-label="ZeroSignal, TEE nodes. Hardware attested: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="zs-att" data-c="opencode" aria-label="ZeroSignal, TEE nodes. Open code: 4 out of 5. Show the evidence.">4</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="zs-att" data-c="serve" aria-label="ZeroSignal, TEE nodes. Anyone can serve: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="zs-att" data-c="kill" aria-label="ZeroSignal, TEE nodes. Hard to kill: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="zs-att" data-c="routing" aria-label="ZeroSignal, TEE nodes. Client routing: 2 out of 5. Show the evidence.">2</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/zerosignal" data-prod="zs-any" aria-label="All scores for ZeroSignal, any node" aria-describedby="r-zs-any"><span class="pn">ZeroSignal <span class="pm">any node</span></span><span class="reason" id="r-zs-any">Same network, any operator. That operator could read the prompt, but not tell who sent it.</span></a></th><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="zs-any" data-c="identity" aria-label="ZeroSignal, any node. Identity: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="zs-any" data-c="pii" aria-label="ZeroSignal, any node. No PII to use: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="zs-any" data-c="payment" aria-label="ZeroSignal, any node. Payment: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="zs-any" data-c="prompt" aria-label="ZeroSignal, any node. Prompt secrecy: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="zs-any" data-c="split" aria-label="ZeroSignal, any node. IP/Prompt split: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="zs-any" data-c="history" aria-label="ZeroSignal, any node. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="zs-any" data-c="attested" aria-label="ZeroSignal, any node. Hardware attested: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="zs-any" data-c="opencode" aria-label="ZeroSignal, any node. Open code: 4 out of 5. Show the evidence.">4</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="zs-any" data-c="serve" aria-label="ZeroSignal, any node. Anyone can serve: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="zs-any" data-c="kill" aria-label="ZeroSignal, any node. Hard to kill: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="zs-any" data-c="routing" aria-label="ZeroSignal, any node. Client routing: 5 out of 5. Show the evidence.">5</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/morpheus" data-prod="morpheus" aria-label="All scores for Morpheus, native node" aria-describedby="r-morpheus"><span class="pn">Morpheus <span class="pm">native node</span></span><span class="reason" id="r-morpheus">Open providers anyone can join. Skip its hosted gateway, which is centralized.</span></a></th><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="morpheus" data-c="identity" aria-label="Morpheus, native node. Identity: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="morpheus" data-c="pii" aria-label="Morpheus, native node. No PII to use: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="morpheus" data-c="payment" aria-label="Morpheus, native node. Payment: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="morpheus" data-c="prompt" aria-label="Morpheus, native node. Prompt secrecy: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="morpheus" data-c="split" aria-label="Morpheus, native node. IP/Prompt split: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="morpheus" data-c="history" aria-label="Morpheus, native node. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="morpheus" data-c="attested" aria-label="Morpheus, native node. Hardware attested: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="morpheus" data-c="opencode" aria-label="Morpheus, native node. Open code: 4 out of 5. Show the evidence.">4</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="morpheus" data-c="serve" aria-label="Morpheus, native node. Anyone can serve: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="morpheus" data-c="kill" aria-label="Morpheus, native node. Hard to kill: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="morpheus" data-c="routing" aria-label="Morpheus, native node. Client routing: 5 out of 5. Show the evidence.">5</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/morpheus" data-prod="morpheus-tee" aria-label="All scores for Morpheus, TEE models" aria-describedby="r-morpheus-tee"><span class="pn">Morpheus <span class="pm">TEE models</span></span><span class="reason" id="r-morpheus-tee">Attested hardware with the GPU checked, but prompts reach it unencrypted over plain TCP, and the model server isn&#39;t matched to a public build.</span></a></th><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="morpheus-tee" data-c="identity" aria-label="Morpheus, TEE models. Identity: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="morpheus-tee" data-c="pii" aria-label="Morpheus, TEE models. No PII to use: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="morpheus-tee" data-c="payment" aria-label="Morpheus, TEE models. Payment: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="morpheus-tee" data-c="prompt" aria-label="Morpheus, TEE models. Prompt secrecy: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="morpheus-tee" data-c="split" aria-label="Morpheus, TEE models. IP/Prompt split: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="morpheus-tee" data-c="history" aria-label="Morpheus, TEE models. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="morpheus-tee" data-c="attested" aria-label="Morpheus, TEE models. Hardware attested: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="morpheus-tee" data-c="opencode" aria-label="Morpheus, TEE models. Open code: 4 out of 5. Show the evidence.">4</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="morpheus-tee" data-c="serve" aria-label="Morpheus, TEE models. Anyone can serve: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="morpheus-tee" data-c="kill" aria-label="Morpheus, TEE models. Hard to kill: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="morpheus-tee" data-c="routing" aria-label="Morpheus, TEE models. Client routing: 5 out of 5. Show the evidence.">5</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/libertai" data-prod="libertai" aria-label="All scores for LibertAI, TEE models" aria-describedby="r-libertai"><span class="pn">LibertAI <span class="pm">TEE models</span></span><span class="reason" id="r-libertai">Community compute, pay per request with no account. Its gateway picks the node by default.</span></a></th><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="libertai" data-c="identity" aria-label="LibertAI, TEE models. Identity: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="libertai" data-c="pii" aria-label="LibertAI, TEE models. No PII to use: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="libertai" data-c="payment" aria-label="LibertAI, TEE models. Payment: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="libertai" data-c="prompt" aria-label="LibertAI, TEE models. Prompt secrecy: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="libertai" data-c="split" aria-label="LibertAI, TEE models. IP/Prompt split: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="libertai" data-c="history" aria-label="LibertAI, TEE models. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="libertai" data-c="attested" aria-label="LibertAI, TEE models. Hardware attested: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="libertai" data-c="opencode" aria-label="LibertAI, TEE models. Open code: 4 out of 5. Show the evidence.">4</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="libertai" data-c="serve" aria-label="LibertAI, TEE models. Anyone can serve: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="libertai" data-c="kill" aria-label="LibertAI, TEE models. Hard to kill: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="libertai" data-c="routing" aria-label="LibertAI, TEE models. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/chutes" data-prod="chutes" aria-label="All scores for Chutes, TEE models" aria-describedby="r-chutes"><span class="pn">Chutes <span class="pm">TEE models</span></span><span class="reason" id="r-chutes">Independent miners run the models. Chutes&#39; API sees each prompt on the default path.</span></a></th><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="chutes" data-c="identity" aria-label="Chutes, TEE models. Identity: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="chutes" data-c="pii" aria-label="Chutes, TEE models. No PII to use: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="chutes" data-c="payment" aria-label="Chutes, TEE models. Payment: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="chutes" data-c="prompt" aria-label="Chutes, TEE models. Prompt secrecy: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="chutes" data-c="split" aria-label="Chutes, TEE models. IP/Prompt split: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="chutes" data-c="history" aria-label="Chutes, TEE models. Local history: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="chutes" data-c="attested" aria-label="Chutes, TEE models. Hardware attested: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="chutes" data-c="opencode" aria-label="Chutes, TEE models. Open code: 4 out of 5. Show the evidence.">4</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="chutes" data-c="serve" aria-label="Chutes, TEE models. Anyone can serve: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="chutes" data-c="kill" aria-label="Chutes, TEE models. Hard to kill: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="chutes" data-c="routing" aria-label="Chutes, TEE models. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        </tbody>
+        <tbody>
+        <tr class="t-group" role="row"><th role="rowheader" scope="rowgroup" colspan="13"><span>TEE companies</span></th></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/confer" data-prod="confer" aria-label="All scores for Confer" aria-describedby="r-confer"><span class="pn">Confer</span><span class="reason" id="r-confer">Prompts sealed in attested code, but the configuration and model aren&#39;t measured. One company runs all of it.</span></a></th><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="confer" data-c="identity" aria-label="Confer. Identity: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="confer" data-c="pii" aria-label="Confer. No PII to use: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="confer" data-c="payment" aria-label="Confer. Payment: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="confer" data-c="prompt" aria-label="Confer. Prompt secrecy: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="confer" data-c="split" aria-label="Confer. IP/Prompt split: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="confer" data-c="history" aria-label="Confer. Local history: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="confer" data-c="attested" aria-label="Confer. Hardware attested: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="confer" data-c="opencode" aria-label="Confer. Open code: 4 out of 5. Show the evidence.">4</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="confer" data-c="serve" aria-label="Confer. Anyone can serve: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="confer" data-c="kill" aria-label="Confer. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="confer" data-c="routing" aria-label="Confer. Client routing: 2 out of 5. Show the evidence.">2</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/tinfoil" data-prod="tinfoil" aria-label="All scores for Tinfoil" aria-describedby="r-tinfoil"><span class="pn">Tinfoil</span><span class="reason" id="r-tinfoil">Your app checks and encrypts to Tinfoil&#39;s attested router, which checks the GPU servers, but the router runs AMD firmware below AMD&#39;s security minimum. Needs an account; one company runs it.</span></a></th><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="tinfoil" data-c="identity" aria-label="Tinfoil. Identity: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="tinfoil" data-c="pii" aria-label="Tinfoil. No PII to use: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="tinfoil" data-c="payment" aria-label="Tinfoil. Payment: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="tinfoil" data-c="prompt" aria-label="Tinfoil. Prompt secrecy: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="tinfoil" data-c="split" aria-label="Tinfoil. IP/Prompt split: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="tinfoil" data-c="history" aria-label="Tinfoil. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="tinfoil" data-c="attested" aria-label="Tinfoil. Hardware attested: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="tinfoil" data-c="opencode" aria-label="Tinfoil. Open code: 5 out of 5. Show the evidence.">5</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="tinfoil" data-c="serve" aria-label="Tinfoil. Anyone can serve: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="tinfoil" data-c="kill" aria-label="Tinfoil. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="tinfoil" data-c="routing" aria-label="Tinfoil. Client routing: 2 out of 5. Show the evidence.">2</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/maple" data-prod="maple" aria-label="All scores for Maple" aria-describedby="r-maple"><span class="pn">Maple</span><span class="reason" id="r-maple">Your app encrypts to an attested enclave that Maple&#39;s public CI rebuilds and checks. Past it, routes rely on other companies&#39; GPU checks.</span></a></th><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="maple" data-c="identity" aria-label="Maple. Identity: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="maple" data-c="pii" aria-label="Maple. No PII to use: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="maple" data-c="payment" aria-label="Maple. Payment: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="maple" data-c="prompt" aria-label="Maple. Prompt secrecy: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="maple" data-c="split" aria-label="Maple. IP/Prompt split: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="maple" data-c="history" aria-label="Maple. Local history: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="maple" data-c="attested" aria-label="Maple. Hardware attested: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="maple" data-c="opencode" aria-label="Maple. Open code: 4 out of 5. Show the evidence.">4</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="maple" data-c="serve" aria-label="Maple. Anyone can serve: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="maple" data-c="kill" aria-label="Maple. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="maple" data-c="routing" aria-label="Maple. Client routing: 2 out of 5. Show the evidence.">2</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/near-ai" data-prod="near" aria-label="All scores for NEAR AI, TEE models" aria-describedby="r-near"><span class="pn">NEAR AI <span class="pm">TEE models</span></span><span class="reason" id="r-near">Attested hardware, but the model stack starts after the measurement. NEAR AI&#39;s gateway handles prompts in plaintext by default.</span></a></th><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="near" data-c="identity" aria-label="NEAR AI, TEE models. Identity: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="near" data-c="pii" aria-label="NEAR AI, TEE models. No PII to use: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="near" data-c="payment" aria-label="NEAR AI, TEE models. Payment: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="near" data-c="prompt" aria-label="NEAR AI, TEE models. Prompt secrecy: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="near" data-c="split" aria-label="NEAR AI, TEE models. IP/Prompt split: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="near" data-c="history" aria-label="NEAR AI, TEE models. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="near" data-c="attested" aria-label="NEAR AI, TEE models. Hardware attested: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="near" data-c="opencode" aria-label="NEAR AI, TEE models. Open code: 4 out of 5. Show the evidence.">4</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="near" data-c="serve" aria-label="NEAR AI, TEE models. Anyone can serve: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="near" data-c="kill" aria-label="NEAR AI, TEE models. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="near" data-c="routing" aria-label="NEAR AI, TEE models. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/redpill" data-prod="redpill" aria-label="All scores for RedPill / Phala, TEE models" aria-describedby="r-redpill"><span class="pn">RedPill / Phala <span class="pm">TEE models</span></span><span class="reason" id="r-redpill">An attested gateway handles your prompt in plaintext and forwards it only to model servers it verifies, but the routes and checks are set outside the measurement.</span></a></th><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="redpill" data-c="identity" aria-label="RedPill / Phala, TEE models. Identity: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="redpill" data-c="pii" aria-label="RedPill / Phala, TEE models. No PII to use: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="redpill" data-c="payment" aria-label="RedPill / Phala, TEE models. Payment: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="redpill" data-c="prompt" aria-label="RedPill / Phala, TEE models. Prompt secrecy: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="redpill" data-c="split" aria-label="RedPill / Phala, TEE models. IP/Prompt split: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="redpill" data-c="history" aria-label="RedPill / Phala, TEE models. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="redpill" data-c="attested" aria-label="RedPill / Phala, TEE models. Hardware attested: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="redpill" data-c="opencode" aria-label="RedPill / Phala, TEE models. Open code: 4 out of 5. Show the evidence.">4</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="redpill" data-c="serve" aria-label="RedPill / Phala, TEE models. Anyone can serve: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="redpill" data-c="kill" aria-label="RedPill / Phala, TEE models. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="redpill" data-c="routing" aria-label="RedPill / Phala, TEE models. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        </tbody>
+        <tbody>
+        <tr class="t-group" role="row"><th role="rowheader" scope="rowgroup" colspan="13"><span>Routers and proxies</span></th></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/nanogpt" data-prod="nanogpt-private" aria-label="All scores for NanoGPT, Private Mode" aria-describedby="r-nanogpt-private"><span class="pn">NanoGPT <span class="pm">Private Mode</span></span><span class="reason" id="r-nanogpt-private">Your browser checks Tinfoil&#39;s enclave and encrypts before NanoGPT sees anything. No email, anonymous pay.</span></a></th><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="nanogpt-private" data-c="identity" aria-label="NanoGPT, Private Mode. Identity: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="nanogpt-private" data-c="pii" aria-label="NanoGPT, Private Mode. No PII to use: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="nanogpt-private" data-c="payment" aria-label="NanoGPT, Private Mode. Payment: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="nanogpt-private" data-c="prompt" aria-label="NanoGPT, Private Mode. Prompt secrecy: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="nanogpt-private" data-c="split" aria-label="NanoGPT, Private Mode. IP/Prompt split: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="nanogpt-private" data-c="history" aria-label="NanoGPT, Private Mode. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="nanogpt-private" data-c="attested" aria-label="NanoGPT, Private Mode. Hardware attested: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="nanogpt-private" data-c="opencode" aria-label="NanoGPT, Private Mode. Open code: 4 out of 5. Show the evidence.">4</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="nanogpt-private" data-c="serve" aria-label="NanoGPT, Private Mode. Anyone can serve: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="nanogpt-private" data-c="kill" aria-label="NanoGPT, Private Mode. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="nanogpt-private" data-c="routing" aria-label="NanoGPT, Private Mode. Client routing: 2 out of 5. Show the evidence.">2</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/nanogpt" data-prod="nanogpt" aria-label="All scores for NanoGPT, TEE models" aria-describedby="r-nanogpt"><span class="pn">NanoGPT <span class="pm">TEE models</span></span><span class="reason" id="r-nanogpt">No email, anonymous pay. On standard TEE routes, its gateway sees the prompt first.</span></a></th><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="nanogpt" data-c="identity" aria-label="NanoGPT, TEE models. Identity: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="nanogpt" data-c="pii" aria-label="NanoGPT, TEE models. No PII to use: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="nanogpt" data-c="payment" aria-label="NanoGPT, TEE models. Payment: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="nanogpt" data-c="prompt" aria-label="NanoGPT, TEE models. Prompt secrecy: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="nanogpt" data-c="split" aria-label="NanoGPT, TEE models. IP/Prompt split: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="nanogpt" data-c="history" aria-label="NanoGPT, TEE models. Local history: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="nanogpt" data-c="attested" aria-label="NanoGPT, TEE models. Hardware attested: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="nanogpt" data-c="opencode" aria-label="NanoGPT, TEE models. Open code: 1 out of 5. Show the evidence.">1</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="nanogpt" data-c="serve" aria-label="NanoGPT, TEE models. Anyone can serve: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="nanogpt" data-c="kill" aria-label="NanoGPT, TEE models. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="nanogpt" data-c="routing" aria-label="NanoGPT, TEE models. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/venice" data-prod="venice-e2ee" aria-label="All scores for Venice, E2EE mode" aria-describedby="r-venice-e2ee"><span class="pn">Venice <span class="pm">E2EE mode</span></span><span class="reason" id="r-venice-e2ee">Encrypted to an enclave, but the key replies are encrypted to passes unprotected through Venice&#39;s server, and GPU servers&#39; serving software isn&#39;t measured. Pro plan, text only.</span></a></th><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="venice-e2ee" data-c="identity" aria-label="Venice, E2EE mode. Identity: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="venice-e2ee" data-c="pii" aria-label="Venice, E2EE mode. No PII to use: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="venice-e2ee" data-c="payment" aria-label="Venice, E2EE mode. Payment: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="venice-e2ee" data-c="prompt" aria-label="Venice, E2EE mode. Prompt secrecy: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="venice-e2ee" data-c="split" aria-label="Venice, E2EE mode. IP/Prompt split: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="venice-e2ee" data-c="history" aria-label="Venice, E2EE mode. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="venice-e2ee" data-c="attested" aria-label="Venice, E2EE mode. Hardware attested: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="venice-e2ee" data-c="opencode" aria-label="Venice, E2EE mode. Open code: 2 out of 5. Show the evidence.">2</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="venice-e2ee" data-c="serve" aria-label="Venice, E2EE mode. Anyone can serve: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="venice-e2ee" data-c="kill" aria-label="Venice, E2EE mode. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="venice-e2ee" data-c="routing" aria-label="Venice, E2EE mode. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/duck-ai" data-prod="duck" aria-label="All scores for Duck.ai, Tinfoil models" aria-describedby="r-duck"><span class="pn">Duck.ai <span class="pm">Tinfoil models</span></span><span class="reason" id="r-duck">No account, even on the paid plan. DuckDuckGo&#39;s servers pass your prompt to Tinfoil.</span></a></th><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="duck" data-c="identity" aria-label="Duck.ai, Tinfoil models. Identity: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="duck" data-c="pii" aria-label="Duck.ai, Tinfoil models. No PII to use: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="duck" data-c="payment" aria-label="Duck.ai, Tinfoil models. Payment: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="duck" data-c="prompt" aria-label="Duck.ai, Tinfoil models. Prompt secrecy: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="duck" data-c="split" aria-label="Duck.ai, Tinfoil models. IP/Prompt split: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="duck" data-c="history" aria-label="Duck.ai, Tinfoil models. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="duck" data-c="attested" aria-label="Duck.ai, Tinfoil models. Hardware attested: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="duck" data-c="opencode" aria-label="Duck.ai, Tinfoil models. Open code: 1 out of 5. Show the evidence.">1</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="duck" data-c="serve" aria-label="Duck.ai, Tinfoil models. Anyone can serve: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="duck" data-c="kill" aria-label="Duck.ai, Tinfoil models. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="duck" data-c="routing" aria-label="Duck.ai, Tinfoil models. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/venice" data-prod="venice-private" aria-label="All scores for Venice, Private mode" aria-describedby="r-venice-private"><span class="pn">Venice <span class="pm">Private mode</span></span><span class="reason" id="r-venice-private">Private by policy, not hardware. History stays in your browser.</span></a></th><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="venice-private" data-c="identity" aria-label="Venice, Private mode. Identity: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="venice-private" data-c="pii" aria-label="Venice, Private mode. No PII to use: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="venice-private" data-c="payment" aria-label="Venice, Private mode. Payment: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="venice-private" data-c="prompt" aria-label="Venice, Private mode. Prompt secrecy: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="venice-private" data-c="split" aria-label="Venice, Private mode. IP/Prompt split: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="venice-private" data-c="history" aria-label="Venice, Private mode. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="venice-private" data-c="attested" aria-label="Venice, Private mode. Hardware attested: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="venice-private" data-c="opencode" aria-label="Venice, Private mode. Open code: 0 out of 5. Show the evidence.">0</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="venice-private" data-c="serve" aria-label="Venice, Private mode. Anyone can serve: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="venice-private" data-c="kill" aria-label="Venice, Private mode. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="venice-private" data-c="routing" aria-label="Venice, Private mode. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/lumo" data-prod="lumo" aria-label="All scores for Lumo, Plus" aria-describedby="r-lumo"><span class="pn">Lumo <span class="pm">Plus</span></span><span class="reason" id="r-lumo">Private by policy from Proton, with no hardware enclave. History syncs with zero-access encryption.</span></a></th><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="lumo" data-c="identity" aria-label="Lumo, Plus. Identity: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="lumo" data-c="pii" aria-label="Lumo, Plus. No PII to use: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="lumo" data-c="payment" aria-label="Lumo, Plus. Payment: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="lumo" data-c="prompt" aria-label="Lumo, Plus. Prompt secrecy: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="lumo" data-c="split" aria-label="Lumo, Plus. IP/Prompt split: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="lumo" data-c="history" aria-label="Lumo, Plus. Local history: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="lumo" data-c="attested" aria-label="Lumo, Plus. Hardware attested: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="lumo" data-c="opencode" aria-label="Lumo, Plus. Open code: 2 out of 5. Show the evidence.">2</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="lumo" data-c="serve" aria-label="Lumo, Plus. Anyone can serve: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="lumo" data-c="kill" aria-label="Lumo, Plus. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="lumo" data-c="routing" aria-label="Lumo, Plus. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/leo" data-prod="leo" aria-label="All scores for Leo, Premium" aria-describedby="r-leo"><span class="pn">Leo <span class="pm">Premium</span></span><span class="reason" id="r-leo">Private by policy from Brave. History stays on your device, and Premium needs an account.</span></a></th><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="leo" data-c="identity" aria-label="Leo, Premium. Identity: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="leo" data-c="pii" aria-label="Leo, Premium. No PII to use: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="leo" data-c="payment" aria-label="Leo, Premium. Payment: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="leo" data-c="prompt" aria-label="Leo, Premium. Prompt secrecy: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="leo" data-c="split" aria-label="Leo, Premium. IP/Prompt split: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s5" type="button" data-p="leo" data-c="history" aria-label="Leo, Premium. Local history: 5 out of 5. Show the evidence.">5</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="leo" data-c="attested" aria-label="Leo, Premium. Hardware attested: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="leo" data-c="opencode" aria-label="Leo, Premium. Open code: 4 out of 5. Show the evidence.">4</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="leo" data-c="serve" aria-label="Leo, Premium. Anyone can serve: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="leo" data-c="kill" aria-label="Leo, Premium. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="leo" data-c="routing" aria-label="Leo, Premium. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/openrouter" data-prod="openrouter" aria-label="All scores for OpenRouter, ZDR only" aria-describedby="r-openrouter"><span class="pn">OpenRouter <span class="pm">ZDR only</span></span><span class="reason" id="r-openrouter">One company handles every prompt in plaintext and picks the provider. Zero data retention is each provider&#39;s promise, which OpenRouter tracks; since November it says it is building checks.</span></a></th><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="openrouter" data-c="identity" aria-label="OpenRouter, ZDR only. Identity: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="openrouter" data-c="pii" aria-label="OpenRouter, ZDR only. No PII to use: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s3" type="button" data-p="openrouter" data-c="payment" aria-label="OpenRouter, ZDR only. Payment: 3 out of 5. Show the evidence.">3</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="openrouter" data-c="prompt" aria-label="OpenRouter, ZDR only. Prompt secrecy: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="openrouter" data-c="split" aria-label="OpenRouter, ZDR only. IP/Prompt split: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s4" type="button" data-p="openrouter" data-c="history" aria-label="OpenRouter, ZDR only. Local history: 4 out of 5. Show the evidence.">4</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="openrouter" data-c="attested" aria-label="OpenRouter, ZDR only. Hardware attested: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="openrouter" data-c="opencode" aria-label="OpenRouter, ZDR only. Open code: 0 out of 5. Show the evidence.">0</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="openrouter" data-c="serve" aria-label="OpenRouter, ZDR only. Anyone can serve: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="openrouter" data-c="kill" aria-label="OpenRouter, ZDR only. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="openrouter" data-c="routing" aria-label="OpenRouter, ZDR only. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        </tbody>
+        <tbody>
+        <tr class="t-group" role="row"><th role="rowheader" scope="rowgroup" colspan="13"><span>Mainstream AI</span></th></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/chatgpt" data-prod="chatgpt" aria-label="All scores for ChatGPT, Plus" aria-describedby="r-chatgpt"><span class="pn">ChatGPT <span class="pm">Plus</span></span><span class="reason" id="r-chatgpt">Trains on chats unless you opt out. Temporary Chats are kept up to 30 days.</span></a></th><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="chatgpt" data-c="identity" aria-label="ChatGPT, Plus. Identity: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="chatgpt" data-c="pii" aria-label="ChatGPT, Plus. No PII to use: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="chatgpt" data-c="payment" aria-label="ChatGPT, Plus. Payment: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="chatgpt" data-c="prompt" aria-label="ChatGPT, Plus. Prompt secrecy: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="chatgpt" data-c="split" aria-label="ChatGPT, Plus. IP/Prompt split: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="chatgpt" data-c="history" aria-label="ChatGPT, Plus. Local history: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="chatgpt" data-c="attested" aria-label="ChatGPT, Plus. Hardware attested: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="chatgpt" data-c="opencode" aria-label="ChatGPT, Plus. Open code: 0 out of 5. Show the evidence.">0</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="chatgpt" data-c="serve" aria-label="ChatGPT, Plus. Anyone can serve: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="chatgpt" data-c="kill" aria-label="ChatGPT, Plus. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="chatgpt" data-c="routing" aria-label="ChatGPT, Plus. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/gemini" data-prod="gemini" aria-label="All scores for Gemini, AI Pro" aria-describedby="r-gemini"><span class="pn">Gemini <span class="pm">AI Pro</span></span><span class="reason" id="r-gemini">Human reviewers read some chats. Kept 72 hours even with Keep Activity off.</span></a></th><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="gemini" data-c="identity" aria-label="Gemini, AI Pro. Identity: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="gemini" data-c="pii" aria-label="Gemini, AI Pro. No PII to use: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="gemini" data-c="payment" aria-label="Gemini, AI Pro. Payment: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="gemini" data-c="prompt" aria-label="Gemini, AI Pro. Prompt secrecy: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="gemini" data-c="split" aria-label="Gemini, AI Pro. IP/Prompt split: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="gemini" data-c="history" aria-label="Gemini, AI Pro. Local history: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="gemini" data-c="attested" aria-label="Gemini, AI Pro. Hardware attested: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="gemini" data-c="opencode" aria-label="Gemini, AI Pro. Open code: 0 out of 5. Show the evidence.">0</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="gemini" data-c="serve" aria-label="Gemini, AI Pro. Anyone can serve: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="gemini" data-c="kill" aria-label="Gemini, AI Pro. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="gemini" data-c="routing" aria-label="Gemini, AI Pro. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/meta-ai" data-prod="meta" aria-label="All scores for Meta AI" aria-describedby="r-meta"><span class="pn">Meta AI</span><span class="reason" id="r-meta">Uses your chats to personalize ads. Opt-in Incognito Chat runs in sealed hardware.</span></a></th><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="meta" data-c="identity" aria-label="Meta AI. Identity: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="meta" data-c="pii" aria-label="Meta AI. No PII to use: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="meta" data-c="payment" aria-label="Meta AI. Payment: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="meta" data-c="prompt" aria-label="Meta AI. Prompt secrecy: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="meta" data-c="split" aria-label="Meta AI. IP/Prompt split: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="meta" data-c="history" aria-label="Meta AI. Local history: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="meta" data-c="attested" aria-label="Meta AI. Hardware attested: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="meta" data-c="opencode" aria-label="Meta AI. Open code: 0 out of 5. Show the evidence.">0</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="meta" data-c="serve" aria-label="Meta AI. Anyone can serve: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="meta" data-c="kill" aria-label="Meta AI. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="meta" data-c="routing" aria-label="Meta AI. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/claude" data-prod="claude" aria-label="All scores for Claude, Pro" aria-describedby="r-claude"><span class="pn">Claude <span class="pm">Pro</span></span><span class="reason" id="r-claude">Trains on chats if the training setting is on. Incognito chats are kept 30 days.</span></a></th><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="claude" data-c="identity" aria-label="Claude, Pro. Identity: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="claude" data-c="pii" aria-label="Claude, Pro. No PII to use: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="claude" data-c="payment" aria-label="Claude, Pro. Payment: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="claude" data-c="prompt" aria-label="Claude, Pro. Prompt secrecy: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="claude" data-c="split" aria-label="Claude, Pro. IP/Prompt split: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="claude" data-c="history" aria-label="Claude, Pro. Local history: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="claude" data-c="attested" aria-label="Claude, Pro. Hardware attested: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="claude" data-c="opencode" aria-label="Claude, Pro. Open code: 0 out of 5. Show the evidence.">0</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="claude" data-c="serve" aria-label="Claude, Pro. Anyone can serve: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="claude" data-c="kill" aria-label="Claude, Pro. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="claude" data-c="routing" aria-label="Claude, Pro. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/grok" data-prod="grok" aria-label="All scores for Grok, SuperGrok" aria-describedby="r-grok"><span class="pn">Grok <span class="pm">SuperGrok</span></span><span class="reason" id="r-grok">Trains on chats unless you opt out. Private Chats are deleted within 30 days.</span></a></th><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="grok" data-c="identity" aria-label="Grok, SuperGrok. Identity: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="grok" data-c="pii" aria-label="Grok, SuperGrok. No PII to use: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="grok" data-c="payment" aria-label="Grok, SuperGrok. Payment: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="grok" data-c="prompt" aria-label="Grok, SuperGrok. Prompt secrecy: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="grok" data-c="split" aria-label="Grok, SuperGrok. IP/Prompt split: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="grok" data-c="history" aria-label="Grok, SuperGrok. Local history: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="grok" data-c="attested" aria-label="Grok, SuperGrok. Hardware attested: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="grok" data-c="opencode" aria-label="Grok, SuperGrok. Open code: 0 out of 5. Show the evidence.">0</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="grok" data-c="serve" aria-label="Grok, SuperGrok. Anyone can serve: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="grok" data-c="kill" aria-label="Grok, SuperGrok. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="grok" data-c="routing" aria-label="Grok, SuperGrok. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        <tr class="t-row" role="row"><th class="t-name" role="rowheader" scope="row"><a class="pname" href="/deepseek" data-prod="deepseek" aria-label="All scores for DeepSeek, API" aria-describedby="r-deepseek"><span class="pn">DeepSeek <span class="pm">API</span></span><span class="reason" id="r-deepseek">Paid through its API. Stores your data on servers in China.</span></a></th><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="deepseek" data-c="identity" aria-label="DeepSeek, API. Identity: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="deepseek" data-c="pii" aria-label="DeepSeek, API. No PII to use: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="deepseek" data-c="payment" aria-label="DeepSeek, API. Payment: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="deepseek" data-c="prompt" aria-label="DeepSeek, API. Prompt secrecy: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="deepseek" data-c="split" aria-label="DeepSeek, API. IP/Prompt split: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s2" type="button" data-p="deepseek" data-c="history" aria-label="DeepSeek, API. Local history: 2 out of 5. Show the evidence.">2</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="deepseek" data-c="attested" aria-label="DeepSeek, API. Hardware attested: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="deepseek" data-c="opencode" aria-label="DeepSeek, API. Open code: 0 out of 5. Show the evidence.">0</button></td><td class="t-gap" aria-hidden="true"></td><td class="t-cell" role="cell"><button class="tile s0" type="button" data-p="deepseek" data-c="serve" aria-label="DeepSeek, API. Anyone can serve: 0 out of 5. Show the evidence.">0</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="deepseek" data-c="kill" aria-label="DeepSeek, API. Hard to kill: 1 out of 5. Show the evidence.">1</button></td><td class="t-cell" role="cell"><button class="tile s1" type="button" data-p="deepseek" data-c="routing" aria-label="DeepSeek, API. Client routing: 1 out of 5. Show the evidence.">1</button></td></tr>
+        </tbody>
+        </table>
+        <!-- /build:table -->
+      </div></div>
+    </div>
+    <ul class="notes">
+      <li>Scored on paid use, paying the most private way each product allows. Where a score still depends on setup, the lower one is shown.</li>
+    </ul>
+  </section>
+
+  <section class="wrap band" id="map" aria-labelledby="map-title">
+    <div class="bandhead">
+      <div>
+        <h2 class="h2" id="map-title">Two questions, one map</h2>
+        <p class="line">Each setup sits at its average score for each question.</p>
+      </div>
+    </div>
+    <div class="mapcard" id="mapcard">
+      <div class="mapscroll"><div id="mapplot" class="map"></div></div>
+      <div class="tip" id="tip" hidden></div>
+    </div>
+    <p class="maphint">Scroll sideways to see the whole map. Tap a dot for its scores.</p>
+    <ul class="notes">
+      <li>Across: the average of the eight scores on tying a prompt to you. Up: the average of the three on taking the service away. Dots at the same spot share a label.</li>
+      <li>Not on the map: a model on your own machine, which would sit in the top right corner. Its limits are model size and speed.</li>
+    </ul>
+  </section>
+
+  <section class="wrap band" id="quits" aria-labelledby="quits-title">
+    <h2 class="h2" id="quits-title">If the company quits tomorrow</h2>
+    <p class="line">What stops, and what keeps running.</p>
+    <div class="quits" id="quitlist">
+      <!-- build:quits -->
+      <div class="q-row q-head" aria-hidden="true"><span></span><span>Stops</span><span>Keeps running</span></div>
+      <div class="q-row"><div class="q-who">A model on your own machine</div><div class="q-stop"><span class="q-lab">Stops: </span>Nothing</div><div class="q-keep"><span class="q-lab">Keeps running: </span>Everything. It never depended on a company.</div></div>
+      <div class="q-row"><div class="q-who">ZeroSignal</div><div class="q-stop"><span class="q-lab">Stops: </span>The hosted web app and its IPFS address</div><div class="q-keep"><span class="q-lab">Keeps running: </span>Operators, the public registry, zs-proxy and any copy of the web app someone pins</div></div>
+      <div class="q-row"><div class="q-who">Morpheus</div><div class="q-stop"><span class="q-lab">Stops: </span>The hosted gateway</div><div class="q-keep"><span class="q-lab">Keeps running: </span>Providers, the contracts and your own node</div></div>
+      <div class="q-row"><div class="q-who">LibertAI</div><div class="q-stop"><span class="q-lab">Stops: </span>The gateway, chat app and the API keys every node checks</div><div class="q-keep"><span class="q-lab">Keeps running: </span>The public code</div></div>
+      <div class="q-row"><div class="q-who">Chutes</div><div class="q-stop"><span class="q-lab">Stops: </span>Its API, which every request passes through</div><div class="q-keep"><span class="q-lab">Keeps running: </span>The miners and the public code</div></div>
+      <div class="q-row"><div class="q-who">Everyone else on this page<small>Confer, Maple, Tinfoil, NEAR AI, RedPill, NanoGPT, Venice, Duck.ai, Lumo, Leo, OpenRouter, ChatGPT, Gemini, Meta AI, Claude, Grok and DeepSeek</small></div><div class="q-stop"><span class="q-lab">Stops: </span>The product</div><div class="q-keep"><span class="q-lab">Keeps running: </span>At most, chats saved on your device</div></div>
+      <!-- /build:quits -->
+    </div>
+  </section>
+
+  <section class="wrap band" id="method" aria-labelledby="method-title">
+    <h2 class="h2" id="method-title">How the scores work</h2>
+    <div class="method">
+      <div class="rules">
+        <div class="rule">
+          <h3 class="h3">One setup per row</h3>
+          <p>Each row is one way of using a product, scored on paid use and the most private way to pay that the product allows. Where a score still depends on setup, the lower one is shown.</p>
+        </div>
+        <div class="rule">
+          <h3 class="h3">Scores and sources</h3>
+          <p>Each column is a statement. 5 means fully true and 0 means not at all. Every score links to the public sources it rests on, checked <time class="checked" datetime="2026-10-22">22 October 2026</time><span class="since">, with some setups rechecked since</span>. The sources describe the products. They don't issue these scores. Where the <a href="https://github.com/amiller/awesome-private-inference" target="_blank" rel="noopener">awesome-private-inference</a> registry audits a product, the scores were checked against its findings too.</p>
+        </div>
+        <div class="rule">
+          <h3 class="h3">TEEs and attestation</h3>
+          <p>A trusted execution environment is hardware that keeps data sealed from the machine's owner. Attestation is its signed proof of which code it runs, which software can check before sending a prompt.</p>
+          <p>Attestation shows which code reads a prompt first. It doesn't always show who runs the model after that, so the scores follow the prompt along the whole path.</p>
+          <p>A public build is a release or image anyone can fetch, which the running code matches byte for byte. Whether that release can be rebuilt from public source is scored under open code, not attestation.</p>
+        </div>
+        <div class="rule">
+          <h3 class="h3">Not scored</h3>
+          <p>Model quality, speed and price. Physical attacks on servers, which researchers have shown work against attested hardware, apply to every attested row alike.</p>
+        </div>
+      </div>
+      <div class="stmts" id="stmts">
+        <!-- build:stmts -->
+        <div class="stmt-g"><h3>Who can tie what you asked to you?</h3><ul class="stmt-list">
+        <li><button class="stmt" type="button" data-col="identity"><b>Identity</b><span>Your account, if any, says nothing about who you are.</span><svg aria-hidden="true"><use href="#i-right"/></svg></button></li>
+        <li><button class="stmt" type="button" data-col="pii"><b>No PII to use</b><span>Needs no personal info at all, not even an email.</span><svg aria-hidden="true"><use href="#i-right"/></svg></button></li>
+        <li><button class="stmt" type="button" data-col="payment"><b>Payment</b><span>Paying doesn&#39;t trace back to you.</span><svg aria-hidden="true"><use href="#i-right"/></svg></button></li>
+        <li><button class="stmt" type="button" data-col="prompt"><b>Prompt secrecy</b><span>Whoever runs the model can&#39;t read your prompt.</span><svg aria-hidden="true"><use href="#i-right"/></svg></button></li>
+        <li><button class="stmt" type="button" data-col="split"><b>IP/Prompt split</b><span>No single party sees both your IP and your prompt.</span><svg aria-hidden="true"><use href="#i-right"/></svg></button></li>
+        <li><button class="stmt" type="button" data-col="history"><b>Local history</b><span>Your chat history stays on your device.</span><svg aria-hidden="true"><use href="#i-right"/></svg></button></li>
+        <li><button class="stmt" type="button" data-col="attested"><b>Hardware attested</b><span>You can check the hardware that seals your prompt.</span><svg aria-hidden="true"><use href="#i-right"/></svg></button></li>
+        <li><button class="stmt" type="button" data-col="opencode"><b>Open code</b><span>The code that handles your prompt is public to read.</span><svg aria-hidden="true"><use href="#i-right"/></svg></button></li>
+        </ul></div>
+        <div class="stmt-g"><h3>Who can take it away?</h3><ul class="stmt-list">
+        <li><button class="stmt" type="button" data-col="serve"><b>Anyone can serve</b><span>Independent operators can run the models.</span><svg aria-hidden="true"><use href="#i-right"/></svg></button></li>
+        <li><button class="stmt" type="button" data-col="kill"><b>Hard to kill</b><span>It keeps running if the company behind it quits.</span><svg aria-hidden="true"><use href="#i-right"/></svg></button></li>
+        <li><button class="stmt" type="button" data-col="routing"><b>Client routing</b><span>Your app picks the server, not a central proxy.</span><svg aria-hidden="true"><use href="#i-right"/></svg></button></li>
+        </ul></div>
+        <!-- /build:stmts -->
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap band" id="faq" aria-labelledby="faq-title">
+    <h2 class="h2" id="faq-title">Common questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Why does Confer score below Tinfoil?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="ans"><p>Confer measures all of its code, but not its configuration or model. Its proxy, model server and log shipper read an operator-supplied file outside the measurement, which also sets where the log shipper sends the system logs, and the model weights load from an unmeasured disk. Tinfoil measures every setting except its secret keys, and pins the model weights by hash.</p></div>
+      </details>
+      <details>
+        <summary>Why do the TEE companies score so low on the second question?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="ans"><p>Each service depends on one company, which runs the gateway or router and decides which servers get work. However strong the hardware, the service ends if that company stops.</p></div>
+      </details>
+      <details>
+        <summary>Is attested hardware enough?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="ans"><p>It's strong, not absolute. <a href="https://tee.fail/" target="_blank" rel="noopener">TEE.fail</a>, research presented at IEEE S&amp;P 2026, showed that someone with physical access to a server and under $1,000 of parts can read secrets from Intel TDX and AMD SEV-SNP machines with DDR5 memory. On Intel it pulled out the machine's attestation key and forged reports that pass Intel's checks, and a faked machine can borrow a real NVIDIA GPU's attestation. That takes a hostile data center, not a remote attacker, and it applies to every attested row here.</p>
+          <p>The hardware is also only one part. The <a href="https://github.com/amiller/awesome-private-inference" target="_blank" rel="noopener">awesome-private-inference</a> registry checks the software around it, route by route, and publishes dated findings rather than grades. Its companion <a href="https://github.com/amiller/devproof-audits-guide" target="_blank" rel="noopener">DevProof</a> audits show how software can undo the hardware: in a controlled test on Chutes, operator code passed one caller's decrypted prompts to another on genuine TEE hardware.</p>
+          <p>The registry doesn't cover every setup here yet. A service whose code is closed can't pass DevProof's <a href="https://github.com/amiller/devproof-audits-guide#stage-1-checklist" target="_blank" rel="noopener">Stage 1 checklist</a>, the bar for a service whose operator can't change its code or take data without notice.</p></div>
+      </details>
+      <details>
+        <summary>Can I use GPT, Claude or Gemini privately?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="ans"><p>Not in the sense this page measures. GPT, Claude and Gemini are closed models. Their makers run them, and so do big clouds: OpenAI's models on Microsoft Azure, and Claude on Amazon Bedrock and Google Cloud. Those clouds don't pass your prompt to the model maker, but the cloud's servers handle it in plaintext, so it could read it, and only a contract limits what it does. OpenAI's open-weight gpt-oss models are the exception. Tinfoil, for one, runs them in attested hardware.</p></div>
+      </details>
+      <details>
+        <summary>What's more private than everything here?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="ans"><p>A model on your own machine. With an open-source app and web search off, nothing leaves it. There's no account or payment to trace, and no company can switch it off. The limits are model size and speed. A home computer runs smaller models than a data center, answers more slowly, and can take a long time to read a long prompt or document before it starts to answer. That's why this page compares cloud services.</p></div>
+      </details>
+      <details>
+        <summary>Why score paid use only?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="ans"><p>Free tiers change often and come with limits, and regular use is usually paid.</p></div>
+      </details>
+      <details>
+        <summary>Why is open code its own column?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="ans"><p>Attestation proves which code is running. Public code lets anyone read what that code does. Checking a privacy claim yourself takes both.</p></div>
+      </details>
+      <details>
+        <summary>Who made this page?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="ans"><p>TxnLab, which also makes ZeroSignal, one of the products compared. ZeroSignal is scored by the same rules as the rest, and every score shows its sources so you can check it.</p></div>
+      </details>
+      <details>
+        <summary>How do I suggest a change?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="ans"><p>Email <a href="mailto:support@txnlab.dev">support@txnlab.dev</a> with the product, the column, the score you'd give and a link to your source.</p></div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <a class="brand" href="/">isitprivate.ai</a>
+  <p>Made by <a href="https://txnlab.dev/">TxnLab</a>, which also makes ZeroSignal. ZeroSignal is scored here by the same rules as the rest, and every score links to the public sources it rests on. Checked <time class="checked" datetime="2026-10-22">22 October 2026</time><span class="since">, with some setups rechecked since</span>. All the data as <a href="data/landscape.json">JSON</a> or <a href="llms-full.txt">plain text</a>, free to reuse under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> with credit to isitprivate.ai.</p>
+  <p>© 2026 TxnLab Inc.</p>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+  <div class="sh-top">
+    <p class="sh-ctx" id="sheet-ctx"></p>
+    <button class="iconbtn" id="sheet-close" type="button" aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div class="sh-body" id="sheet-body"></div>
+</aside>
+
+</body>
+</html>

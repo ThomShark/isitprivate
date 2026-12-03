@@ -1,0 +1,96 @@
+# isitprivate.ai: Private AI landscape
+
+> 25 private AI setups scored from 0 to 5 on 11 questions: 8 on who can tie a prompt to you and 3 on who can take the service away. 5 means the statement is fully true and 0 means not at all. Every score has a written reason and links to the public sources it rests on. Checked 22 October 2026, with some setups rechecked since.
+
+Made by TxnLab, which also makes ZeroSignal, one of the products compared. ZeroSignal is scored by the same rules as the rest. The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit to isitprivate.ai.
+
+## The 11 questions
+
+Who can tie what you asked to you?
+
+- Identity: Your account, if any, says nothing about who you are.
+- No PII to use: Needs no personal info at all, not even an email.
+- Payment: Paying doesn't trace back to you.
+- Prompt secrecy: Whoever runs the model can't read your prompt.
+- IP/Prompt split: No single party sees both your IP and your prompt.
+- Local history: Your chat history stays on your device.
+- Hardware attested: You can check the hardware that seals your prompt.
+- Open code: The code that handles your prompt is public to read.
+
+Who can take it away?
+
+- Anyone can serve: Independent operators can run the models.
+- Hard to kill: It keeps running if the company behind it quits.
+- Client routing: Your app picks the server, not a central proxy.
+
+## Scores
+
+Columns follow the questions above. The averages are the ones the map on the page uses.
+
+| Setup | Type | Identity | No PII to use | Payment | Prompt secrecy | IP/Prompt split | Local history | Hardware attested | Open code | Anyone can serve | Hard to kill | Client routing | Average, tie to you | Average, take away | Checked |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ZeroSignal, TEE nodes | Open networks | 4 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | 5 | 2 | 2 | 4.4 | 3.0 | 2026-12-02 |
+| ZeroSignal, any node | Open networks | 4 | 5 | 4 | 2 | 5 | 5 | 2 | 4 | 5 | 4 | 5 | 3.9 | 4.7 | 2026-10-22 |
+| Morpheus, native node | Open networks | 4 | 5 | 4 | 2 | 1 | 5 | 2 | 4 | 5 | 4 | 5 | 3.4 | 4.7 | 2026-10-22 |
+| Morpheus, TEE models | Open networks | 4 | 5 | 4 | 3 | 1 | 5 | 3 | 4 | 5 | 4 | 5 | 3.6 | 4.7 | 2026-10-22 |
+| LibertAI, TEE models | Open networks | 4 | 5 | 4 | 3 | 2 | 5 | 3 | 4 | 4 | 2 | 1 | 3.8 | 2.3 | 2026-10-22 |
+| Chutes, TEE models | Open networks | 4 | 5 | 3 | 3 | 2 | 2 | 3 | 4 | 4 | 2 | 1 | 3.3 | 2.3 | 2026-10-22 |
+| Confer | TEE companies | 2 | 1 | 2 | 4 | 3 | 4 | 3 | 4 | 0 | 1 | 2 | 2.9 | 1.0 | 2026-10-22 |
+| Tinfoil | TEE companies | 2 | 1 | 2 | 4 | 3 | 5 | 4 | 5 | 0 | 1 | 2 | 3.3 | 1.0 | 2026-11-30 |
+| Maple | TEE companies | 4 | 5 | 3 | 4 | 3 | 3 | 4 | 4 | 1 | 1 | 2 | 3.8 | 1.3 | 2026-10-22 |
+| NEAR AI, TEE models | TEE companies | 3 | 3 | 3 | 3 | 3 | 5 | 3 | 4 | 1 | 1 | 1 | 3.4 | 1.0 | 2026-11-30 |
+| RedPill / Phala, TEE models | TEE companies | 2 | 1 | 2 | 3 | 3 | 5 | 3 | 4 | 1 | 1 | 1 | 2.9 | 1.0 | 2026-11-30 |
+| NanoGPT, Private Mode | Routers and proxies | 4 | 5 | 5 | 4 | 3 | 5 | 4 | 4 | 1 | 1 | 2 | 4.3 | 1.3 | 2026-10-22 |
+| NanoGPT, TEE models | Routers and proxies | 4 | 5 | 5 | 3 | 1 | 4 | 3 | 1 | 1 | 1 | 1 | 3.3 | 1.0 | 2026-10-22 |
+| Venice, E2EE mode | Routers and proxies | 4 | 5 | 3 | 3 | 1 | 5 | 3 | 2 | 1 | 1 | 1 | 3.3 | 1.0 | 2026-11-30 |
+| Duck.ai, Tinfoil models | Routers and proxies | 5 | 2 | 2 | 3 | 1 | 5 | 1 | 1 | 1 | 1 | 1 | 2.5 | 1.0 | 2026-10-22 |
+| Venice, Private mode | Routers and proxies | 4 | 5 | 3 | 2 | 1 | 5 | 0 | 0 | 1 | 1 | 1 | 2.5 | 1.0 | 2026-10-22 |
+| Lumo, Plus | Routers and proxies | 3 | 3 | 3 | 2 | 2 | 4 | 0 | 2 | 0 | 1 | 1 | 2.4 | 0.7 | 2026-10-22 |
+| Leo, Premium | Routers and proxies | 2 | 1 | 2 | 2 | 2 | 5 | 0 | 4 | 1 | 1 | 1 | 2.3 | 1.0 | 2026-10-22 |
+| OpenRouter, ZDR only | Routers and proxies | 2 | 2 | 3 | 2 | 1 | 4 | 0 | 0 | 2 | 1 | 1 | 1.8 | 1.3 | 2026-11-30 |
+| ChatGPT, Plus | Mainstream AI | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0.4 | 0.7 | 2026-10-22 |
+| Gemini, AI Pro | Mainstream AI | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0.1 | 0.7 | 2026-10-22 |
+| Meta AI | Mainstream AI | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0.1 | 0.7 | 2026-10-22 |
+| Claude, Pro | Mainstream AI | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0.3 | 0.7 | 2026-10-22 |
+| Grok, SuperGrok | Mainstream AI | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0.4 | 0.7 | 2026-10-22 |
+| DeepSeek, API | Mainstream AI | 1 | 1 | 1 | 0 | 0 | 2 | 0 | 0 | 0 | 1 | 1 | 0.6 | 0.7 | 2026-10-22 |
+
+## If the company quits tomorrow
+
+- A model on your own machine. Stops: Nothing. Keeps running: Everything. It never depended on a company.
+- ZeroSignal. Stops: The hosted web app and its IPFS address. Keeps running: Operators, the public registry, zs-proxy and any copy of the web app someone pins
+- Morpheus. Stops: The hosted gateway. Keeps running: Providers, the contracts and your own node
+- LibertAI. Stops: The gateway, chat app and the API keys every node checks. Keeps running: The public code
+- Chutes. Stops: Its API, which every request passes through. Keeps running: The miners and the public code
+- Everyone else on this page (Confer, Maple, Tinfoil, NEAR AI, RedPill, NanoGPT, Venice, Duck.ai, Lumo, Leo, OpenRouter, ChatGPT, Gemini, Meta AI, Claude, Grok and DeepSeek). Stops: The product. Keeps running: At most, chats saved on your device
+
+## A page for each product
+
+- [Is ZeroSignal private?](https://isitprivate.ai/zerosignal)
+- [Is Morpheus private?](https://isitprivate.ai/morpheus)
+- [Is LibertAI private?](https://isitprivate.ai/libertai)
+- [Is Chutes private?](https://isitprivate.ai/chutes)
+- [Is Confer private?](https://isitprivate.ai/confer)
+- [Is Tinfoil private?](https://isitprivate.ai/tinfoil)
+- [Is Maple private?](https://isitprivate.ai/maple)
+- [Is NEAR AI private?](https://isitprivate.ai/near-ai)
+- [Is RedPill private?](https://isitprivate.ai/redpill)
+- [Is Phala private?](https://isitprivate.ai/phala)
+- [Is NanoGPT private?](https://isitprivate.ai/nanogpt)
+- [Is Venice private?](https://isitprivate.ai/venice)
+- [Is Duck.ai private?](https://isitprivate.ai/duck-ai)
+- [Is Lumo private?](https://isitprivate.ai/lumo)
+- [Is Leo private?](https://isitprivate.ai/leo)
+- [Is OpenRouter private?](https://isitprivate.ai/openrouter)
+- [Is ChatGPT private?](https://isitprivate.ai/chatgpt)
+- [Is Gemini private?](https://isitprivate.ai/gemini)
+- [Is Meta AI private?](https://isitprivate.ai/meta-ai)
+- [Is Claude private?](https://isitprivate.ai/claude)
+- [Is Grok private?](https://isitprivate.ai/grok)
+- [Is DeepSeek private?](https://isitprivate.ai/deepseek)
+
+## More
+
+- [Every score with its reason and sources](https://isitprivate.ai/llms-full.txt)
+- [All the data as JSON](https://isitprivate.ai/data/landscape.json)
+- [The interactive page](https://isitprivate.ai/)
