@@ -55,7 +55,7 @@ Deep links open the detail sheet: `#tinfoil` for a setup, `#tinfoil.prompt` for 
 
 ## Corrections
 
-Think a score is wrong? [Open an issue](https://github.com/TxnLab/isitprivate/issues/new) with the product, the column, the score you'd give and a link to your source.
+Think a score is wrong? [Open a score correction](https://github.com/TxnLab/isitprivate/issues/new?template=score-correction.yml) with the product, the column, the score you'd give and a link to your source.
 
 Or send a pull request: change the score, its reason and its sources in `data/landscape.json` (see [Updating scores](#updating-scores)), run `node build.mjs`, and commit what it changes. Every score needs a public source behind it.
 

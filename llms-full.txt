@@ -1133,4 +1133,4 @@ TxnLab, which also makes ZeroSignal, one of the products compared. ZeroSignal is
 
 ### How do I suggest a change?
 
-[Open an issue on GitHub](https://github.com/TxnLab/isitprivate/issues/new) with the product, the column, the score you'd give and a link to your source. Or send a pull request: every score, reason and source is in [data/landscape.json](https://github.com/TxnLab/isitprivate/blob/main/data/landscape.json).
+[Open an issue on GitHub](https://github.com/TxnLab/isitprivate/issues/new?template=score-correction.yml) with the product, the column, the score you'd give and a link to your source. Or send a pull request: every score, reason and source is in [data/landscape.json](https://github.com/TxnLab/isitprivate/blob/main/data/landscape.json).
