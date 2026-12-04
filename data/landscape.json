@@ -216,12 +216,12 @@
   "products": [
     {
       "id": "zs-att",
-      "checked": "2026-12-02",
+      "checked": "2026-12-04",
       "name": "ZeroSignal",
       "mode": "TEE nodes",
       "group": "open",
       "reason": "Decrypted inside a CPU enclave your app checks, then passed to Tinfoil's router enclave, which that enclave checks, and on to a model enclave Tinfoil checks. No email or card, and your IP and your prompt reach different parties. The one node doing this is TxnLab's, and Tinfoil runs the models.",
-      "setup": "Web app at zerosignal.ai with Only use attested nodes on and a model whose details show Upstream enclave checked, or zs-proxy 0.40.0 or later requiring attested nodes with one of those models, funded with crypto, relays on (the default). Today that is one node, which forwards to Tinfoil and serves Kimi K3.1 Pro, DeepSeek V4.1 Flash, GLM 5.3 and gpt-oss-120b.",
+      "setup": "Web app at zerosignal.ai with Only use attested nodes on and a model whose details show Upstream enclave checked, or zs-proxy 0.40.1 or later requiring attested nodes with one of those models, funded with crypto, relays on (the default). Today that is one node, which forwards to Tinfoil and serves Kimi K3.1 Pro, DeepSeek V4.1 Flash, GLM 5.3 and gpt-oss-120b.",
       "quits": "The hosted web app, the ipfs.zerosignal.ai address and both attested nodes, which TxnLab runs, stop. Operators, the public registry and zs-proxy keep working, but no attested node would remain until someone runs one from a zs-node release or its public source. Your recovery phrase opens your account on any copy of the web app someone pins.",
       "notes": [
         [
@@ -328,10 +328,10 @@
         "identity": "A passkey on your device is the account, with no email or password. Your balance has a public address that groups your payments together but carries no name.",
         "pii": "Nothing personal is needed when you fund with crypto. Card funding runs through Coinbase, which verifies your identity.",
         "payment": "You pay per message from a balance you hold. Payments settle on a public ledger under a stable address that isn't your name. Anyone can see which payments came from it, when and how much, but not what you asked.",
-        "prompt": "Your device encrypts it to a key held in the node's CPU enclave. The node forwards it over a connection pinned to Tinfoil's router enclave, which it checks first, and the router passes it to a model enclave with GPUs in confidential mode. The router's check of that enclave is looser than the node's check of the router, and on 29 November some model enclaves ran AMD firmware without AMD's published fixes. The router runs AMD firmware below the minimum AMD's November bulletins set, which ZeroSignal accepts. The node's own Intel host is within Intel's grace period for its August update. Web searches also leave the enclave.",
+        "prompt": "Your device encrypts it to a key held in the node's CPU enclave. The node forwards it over a connection pinned to Tinfoil's router enclave, which it checks first, and the router passes it to a model enclave with GPUs in confidential mode. Tinfoil vouches for most model enclaves' configurations under its own signing key, and how the router checks those enclaves hasn't been measured. On 29 November its check was looser than the node's check of the router, and some model enclaves ran AMD firmware without AMD's published fixes. The router runs AMD firmware below the minimum AMD's November bulletins set, which ZeroSignal accepts. The node's own Intel host is within Intel's grace period for its August update. Web searches also leave the enclave.",
         "split": "A relay run by a different operator sees your IP but not the request. The node sees the prompt inside its enclave and only the relay's address, and Tinfoil sees it inside its enclaves and only the node's address.",
         "history": "Chats are stored encrypted on your device. Optional sync goes to a folder or bucket you choose, encrypted with a key from your passkey.",
-        "attested": "Before sending, your app checks the node's CPU attestation, boot chain, configuration and exact zs-node release, byte for byte. That configuration names Tinfoil's router and the Tinfoil model repositories it may send these models to. The node checks the router against Tinfoil's signed releases at startup and on a timer, with a firmware floor set to the router's current firmware, below AMD's newest fixes, and the router checks the model enclave. The node marks the model weights as not verified by itself. Your app doesn't check Tinfoil itself, but the zs-node release it checks, including the code that checks Tinfoil's router, rebuilds byte for byte from public source.",
+        "attested": "Before sending, your app checks the node's CPU attestation, boot chain, configuration and exact zs-node release, byte for byte. That configuration names Tinfoil's router and, for each model, the entry in Tinfoil's model registry whose enclaves the router may send it to. The node checks the router against Tinfoil's signed releases at startup and on a timer, with a firmware floor set to the router's current firmware, below AMD's newest fixes, and the router checks the model enclave. The node marks the model weights as not verified by itself. Your app doesn't check Tinfoil itself, but the zs-node release it checks, including the code that checks Tinfoil's router, rebuilds byte for byte from public source.",
         "opencode": "The protocol, both payer SDKs, the attestation verifier and zs-proxy are public under Apache 2.0, and so is Tinfoil's enclave code. zs-node, which decrypts your prompt and checks Tinfoil's router, is public under the Functional Source License, and each release is also licensed under Apache 2.0 two years after it is published. The image both attested nodes run rebuilds byte for byte from its public release tag. The web app, which runs on the TypeScript SDK, is closed.",
         "serve": "Anyone can stake $250 and register a node, with no approval step, and attested-only routing admits it once your app's check of its hardware passes. Such a node can run a CPU-sized model inside its own enclave or forward to an attested upstream such as Tinfoil. Payers don't yet accept nodes with GPUs attached. Today only TxnLab's node serves these models, through Tinfoil.",
         "kill": "Both attested nodes are TxnLab's, so this setup stops if the company quits. Anyone could run an attested node from the published zs-node image, or build and update one from its public source when Tinfoil's router changes in a way it pins. zs-proxy accepts such a build once its config lists the new image and compose, if it runs on an OS image zs-proxy already trusts; the web app accepts only the releases its own trust list names. Operators, the public registry and zs-proxy keep working, and the app runs from any IPFS copy someone pins.",
@@ -2639,8 +2639,8 @@
       "https://github.com/TxnLab/zs-node"
     ],
     "zs-node-release": [
-      "zs-node v0.38.0 release workflow: the reproducible image build",
-      "https://github.com/TxnLab/zs-node/blob/c71db3551f143da1a50a80f528289b41e6b5b414/.github/workflows/release-docker.yml"
+      "zs-node v0.39.0 release workflow: the reproducible image build",
+      "https://github.com/TxnLab/zs-node/blob/55bd67ccf61324b68f734a61efe93c538ddd077a/.github/workflows/release-docker.yml"
     ],
     "zs-proxy-repo": [
       "zs-proxy on GitHub",

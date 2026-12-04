@@ -29,7 +29,7 @@ Columns follow the questions above. The averages are the ones the map on the pag
 
 | Setup | Type | Identity | No PII to use | Payment | Prompt secrecy | IP/Prompt split | Local history | Hardware attested | Open code | Anyone can serve | Hard to kill | Client routing | Average, tie to you | Average, take away | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ZeroSignal, TEE nodes | Open networks | 4 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | 5 | 2 | 2 | 4.4 | 3.0 | 2026-12-02 |
+| ZeroSignal, TEE nodes | Open networks | 4 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | 5 | 2 | 2 | 4.4 | 3.0 | 2026-12-04 |
 | ZeroSignal, any node | Open networks | 4 | 5 | 4 | 2 | 5 | 5 | 2 | 4 | 5 | 4 | 5 | 3.9 | 4.7 | 2026-10-22 |
 | Morpheus, native node | Open networks | 4 | 5 | 4 | 2 | 1 | 5 | 2 | 4 | 5 | 4 | 5 | 3.4 | 4.7 | 2026-10-22 |
 | Morpheus, TEE models | Open networks | 4 | 5 | 4 | 3 | 1 | 5 | 3 | 4 | 5 | 4 | 5 | 3.6 | 4.7 | 2026-10-22 |
