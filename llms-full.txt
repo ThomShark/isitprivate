@@ -1,6 +1,6 @@
 # isitprivate.ai: Private AI landscape
 
-> 25 private AI setups scored from 0 to 5 on 11 questions: 8 on who can tie a prompt to you and 3 on who can take the service away. 5 means the statement is fully true and 0 means not at all. Every score has a written reason and links to the public sources it rests on. Checked 22 October 2026, with some setups rechecked since.
+> 26 private AI setups scored from 0 to 5 on 11 questions: 8 on who can tie a prompt to you and 3 on who can take the service away. 5 means the statement is fully true and 0 means not at all. Every score has a written reason and links to the public sources it rests on. Checked 22 October 2026, with some setups rechecked since.
 
 Made by TxnLab, which also makes ZeroSignal, one of the products compared. ZeroSignal is scored by the same rules as the rest. The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit to isitprivate.ai.
 
@@ -189,6 +189,7 @@ Columns follow the questions above. The averages are the ones the map on the pag
 | Claude, Pro | Mainstream AI | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0.3 | 0.7 | 2026-10-22 |
 | Grok, SuperGrok | Mainstream AI | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0.4 | 0.7 | 2026-10-22 |
 | DeepSeek, API | Mainstream AI | 1 | 1 | 1 | 0 | 0 | 2 | 0 | 0 | 0 | 1 | 1 | 0.6 | 0.7 | 2026-10-22 |
+| Nodecode, Cyber v1 API (crypto) | Routers and proxies | 4 | 5 | 5 | 2 | 1 | 5 | 0 | 2 | 0 | 1 | 1 | 3.0 | 0.7 | 2026-12-08 |
 
 ## Every setup
 
@@ -1083,6 +1084,42 @@ Who can take it away?
 Notes:
 
 - DeepSeek's model weights are public, so other hosts run the same models as separate services. Sources: [DeepSeek on Hugging Face](https://huggingface.co/deepseek-ai)
+
+### Nodecode, Cyber v1 API (crypto)
+
+Routers and proxies. No email, KYC, or card needed when onboarded with Monero or x402, and prompts stay in volatile RAM only, but inference runs outside a hardware TEE so you trust Foresight Labs' memory-only architecture.
+
+Page: https://isitprivate.ai/nodecode
+
+Average on who can tie it to you: 3.0. Average on who can take it away: 0.7.
+
+Setup scored: Nodecode Cyber v1 API provisioned via anonymous crypto onboarding (/skill.md) and paid in Monero (XMR), with the open-source CLI.
+
+If the company quits: The hosted Cyber v1 API stops. The MIT-licensed CLI harness and open-weight base model remain public.
+
+Checked 8 December 2026.
+
+Who can tie what you asked to you?
+
+- Identity: 4 out of 5. Autonomous crypto onboarding issues a pseudonymous sk-nc- API key with no email or name, though calls under the same key link together at the gateway. Web sign-up uses email. Sources: [Nodecode autonomous agent onboarding (skill.md)](https://nodecode.ai/skill.md), [Nodecode Crypto LLM API (no KYC)](https://nodecode.ai/crypto-llm-api)
+- No PII to use: 5 out of 5. No email, phone, name, or KYC is requested when provisioning a key via /skill.md or x402. Sources: [Nodecode autonomous agent onboarding (skill.md)](https://nodecode.ai/skill.md), [Nodecode Crypto LLM API (no KYC)](https://nodecode.ai/crypto-llm-api)
+- Payment: 5 out of 5. Accepts Monero (XMR) natively with no KYC, alongside Bitcoin, Ether, USDT, USDC (including x402), and card. Sources: [Nodecode Crypto LLM API (no KYC)](https://nodecode.ai/crypto-llm-api), [Nodecode Pricing](https://nodecode.ai/pricing)
+- Prompt secrecy: 2 out of 5. Prompts are handled in plaintext inside Foresight Labs' gateway and GPU memory (no hardware TEE). Published invariants enforce zero prompt logging, disabled swap and core dumps, per-org HMAC cache_salt isolation, and 30-minute volatile KV expiry. Sources: [Nodecode Zero Data Retention architecture](https://nodecode.ai/zero-data-retention), [Nodecode Privacy Policy](https://nodecode.ai/privacy)
+- IP/Prompt split: 1 out of 5. Foresight Labs operates both the edge and inference path, so one operator sees IP and prompt in transit; edge logs strip auth headers and write only to noswap RAM tmpfs. Sources: [Nodecode Zero Data Retention architecture](https://nodecode.ai/zero-data-retention), [Nodecode Privacy Policy](https://nodecode.ai/privacy)
+- Local history: 5 out of 5. The API stores no prompt or response history, and the open-source CLI keeps session files locally on the user's machine. Sources: [Nodecode Zero Data Retention architecture](https://nodecode.ai/zero-data-retention), [Nodecode open-source CLI harness (MIT)](https://github.com/nodecode-ai/nodecode)
+- Hardware attested: 0 out of 5. Runs on standard GPU servers without hardware TEE remote attestation. Sources: [Nodecode Zero Data Retention architecture](https://nodecode.ai/zero-data-retention)
+- Open code: 2 out of 5. The Nodecode CLI harness is MIT-licensed on GitHub, while the hosted API gateway and serving stack are closed. Sources: [Nodecode open-source CLI harness (MIT)](https://github.com/nodecode-ai/nodecode), [Nodecode Cyber v1 model card](https://nodecode.ai/cyber)
+
+Who can take it away?
+
+- Anyone can serve: 0 out of 5. Foresight Labs (Netherlands, EU) runs the Cyber v1 inference fleet directly with no third-party resellers. Sources: [Nodecode Zero Data Retention architecture](https://nodecode.ai/zero-data-retention), [Nodecode Cyber v1 model card](https://nodecode.ai/cyber)
+- Hard to kill: 1 out of 5. If Foresight Labs shuts down, the hosted Cyber v1 endpoint stops. Sources: [Nodecode Cyber v1 model card](https://nodecode.ai/cyber), [Nodecode open-source CLI harness (MIT)](https://github.com/nodecode-ai/nodecode)
+- Client routing: 1 out of 5. Nodecode's gateway routes requests across its own GPU nodes; callers choose the model, not the backend node. Sources: [Nodecode Zero Data Retention architecture](https://nodecode.ai/zero-data-retention)
+
+Notes:
+
+- Nodecode is operated by Foresight Labs (Netherlands, EU, KvK 97182214) and serves an abliterated native FP8 DeepSeek V4.1 Flash 1017 endpoint over OpenAI Chat, OpenAI Responses, and Anthropic Messages. Sources: [Nodecode Cyber v1 model card](https://nodecode.ai/cyber), [Nodecode Zero Data Retention architecture](https://nodecode.ai/zero-data-retention)
+- Web accounts use email sign-up and optional card billing; this row scores the documented zero-PII crypto onboarding flow (/skill.md) funded with Monero. Sources: [Nodecode autonomous agent onboarding (skill.md)](https://nodecode.ai/skill.md), [Nodecode Crypto LLM API (no KYC)](https://nodecode.ai/crypto-llm-api)
 
 ## If the company quits tomorrow
 

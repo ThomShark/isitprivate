@@ -2508,6 +2508,103 @@
         "routing": []
       },
       "map": "DeepSeek"
+    },
+    {
+      "id": "nodecode",
+      "checked": "2026-12-08",
+      "name": "Nodecode",
+      "mode": "Cyber v1 API (crypto)",
+      "group": "router",
+      "reason": "No email, KYC, or card needed when onboarded with Monero or x402, and prompts stay in volatile RAM only, but inference runs outside a hardware TEE so you trust Foresight Labs' memory-only architecture.",
+      "setup": "Nodecode Cyber v1 API provisioned via anonymous crypto onboarding (/skill.md) and paid in Monero (XMR), with the open-source CLI.",
+      "quits": "The hosted Cyber v1 API stops. The MIT-licensed CLI harness and open-weight base model remain public.",
+      "s": {
+        "identity": 4,
+        "pii": 5,
+        "payment": 5,
+        "prompt": 2,
+        "split": 1,
+        "history": 5,
+        "attested": 0,
+        "opencode": 2,
+        "serve": 0,
+        "kill": 1,
+        "routing": 1
+      },
+      "w": {
+        "identity": "Autonomous crypto onboarding issues a pseudonymous sk-nc- API key with no email or name, though calls under the same key link together at the gateway. Web sign-up uses email.",
+        "pii": "No email, phone, name, or KYC is requested when provisioning a key via /skill.md or x402.",
+        "payment": "Accepts Monero (XMR) natively with no KYC, alongside Bitcoin, Ether, USDT, USDC (including x402), and card.",
+        "prompt": "Prompts are handled in plaintext inside Foresight Labs' gateway and GPU memory (no hardware TEE). Published invariants enforce zero prompt logging, disabled swap and core dumps, per-org HMAC cache_salt isolation, and 30-minute volatile KV expiry.",
+        "split": "Foresight Labs operates both the edge and inference path, so one operator sees IP and prompt in transit; edge logs strip auth headers and write only to noswap RAM tmpfs.",
+        "history": "The API stores no prompt or response history, and the open-source CLI keeps session files locally on the user's machine.",
+        "attested": "Runs on standard GPU servers without hardware TEE remote attestation.",
+        "opencode": "The Nodecode CLI harness is MIT-licensed on GitHub, while the hosted API gateway and serving stack are closed.",
+        "serve": "Foresight Labs (Netherlands, EU) runs the Cyber v1 inference fleet directly with no third-party resellers.",
+        "kill": "If Foresight Labs shuts down, the hosted Cyber v1 endpoint stops.",
+        "routing": "Nodecode's gateway routes requests across its own GPU nodes; callers choose the model, not the backend node."
+      },
+      "src": {
+        "identity": [
+          "nc-skill",
+          "nc-crypto"
+        ],
+        "pii": [
+          "nc-skill",
+          "nc-crypto"
+        ],
+        "payment": [
+          "nc-crypto",
+          "nc-pricing"
+        ],
+        "prompt": [
+          "nc-zdr",
+          "nc-privacy"
+        ],
+        "split": [
+          "nc-zdr",
+          "nc-privacy"
+        ],
+        "history": [
+          "nc-zdr",
+          "nc-gh"
+        ],
+        "attested": [
+          "nc-zdr"
+        ],
+        "opencode": [
+          "nc-gh",
+          "nc-cyber"
+        ],
+        "serve": [
+          "nc-zdr",
+          "nc-cyber"
+        ],
+        "kill": [
+          "nc-cyber",
+          "nc-gh"
+        ],
+        "routing": [
+          "nc-zdr"
+        ]
+      },
+      "notes": [
+        [
+          "Nodecode is operated by Foresight Labs (Netherlands, EU, KvK 97182214) and serves an abliterated native FP8 DeepSeek V4.1 Flash 1017 endpoint over OpenAI Chat, OpenAI Responses, and Anthropic Messages.",
+          [
+            "nc-cyber",
+            "nc-zdr"
+          ]
+        ],
+        [
+          "Web accounts use email sign-up and optional card billing; this row scores the documented zero-PII crypto onboarding flow (/skill.md) funded with Monero.",
+          [
+            "nc-skill",
+            "nc-crypto"
+          ]
+        ]
+      ],
+      "map": "Nodecode"
     }
   ],
   "sources": {
@@ -3163,10 +3260,6 @@
       "AMD security bulletin AMD-SB-3038",
       "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-3038.html"
     ],
-    "zs-cc": [
-      "ZeroSignal docs: Confidential compute",
-      "https://docs.zerosignal.ai/concepts/confidential-compute"
-    ],
     "or-incident": [
       "OpenRouter: Data processing incidents on inference providers (22 November 2026)",
       "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers"
@@ -3214,6 +3307,34 @@
     "or-gh": [
       "OpenRouter on GitHub",
       "https://github.com/OpenRouterTeam"
+    ],
+    "nc-zdr": [
+      "Nodecode Zero Data Retention architecture",
+      "https://nodecode.ai/zero-data-retention"
+    ],
+    "nc-privacy": [
+      "Nodecode Privacy Policy",
+      "https://nodecode.ai/privacy"
+    ],
+    "nc-crypto": [
+      "Nodecode Crypto LLM API (no KYC)",
+      "https://nodecode.ai/crypto-llm-api"
+    ],
+    "nc-skill": [
+      "Nodecode autonomous agent onboarding (skill.md)",
+      "https://nodecode.ai/skill.md"
+    ],
+    "nc-cyber": [
+      "Nodecode Cyber v1 model card",
+      "https://nodecode.ai/cyber"
+    ],
+    "nc-pricing": [
+      "Nodecode Pricing",
+      "https://nodecode.ai/pricing"
+    ],
+    "nc-gh": [
+      "Nodecode open-source CLI harness (MIT)",
+      "https://github.com/nodecode-ai/nodecode"
     ]
   },
   "quits": [

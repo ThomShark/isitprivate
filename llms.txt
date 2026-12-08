@@ -1,6 +1,6 @@
 # isitprivate.ai: Private AI landscape
 
-> 25 private AI setups scored from 0 to 5 on 11 questions: 8 on who can tie a prompt to you and 3 on who can take the service away. 5 means the statement is fully true and 0 means not at all. Every score has a written reason and links to the public sources it rests on. Checked 22 October 2026, with some setups rechecked since.
+> 26 private AI setups scored from 0 to 5 on 11 questions: 8 on who can tie a prompt to you and 3 on who can take the service away. 5 means the statement is fully true and 0 means not at all. Every score has a written reason and links to the public sources it rests on. Checked 22 October 2026, with some setups rechecked since.
 
 Made by TxnLab, which also makes ZeroSignal, one of the products compared. ZeroSignal is scored by the same rules as the rest. The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit to isitprivate.ai.
 
@@ -54,6 +54,7 @@ Columns follow the questions above. The averages are the ones the map on the pag
 | Claude, Pro | Mainstream AI | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0.3 | 0.7 | 2026-10-22 |
 | Grok, SuperGrok | Mainstream AI | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0.4 | 0.7 | 2026-10-22 |
 | DeepSeek, API | Mainstream AI | 1 | 1 | 1 | 0 | 0 | 2 | 0 | 0 | 0 | 1 | 1 | 0.6 | 0.7 | 2026-10-22 |
+| Nodecode, Cyber v1 API (crypto) | Routers and proxies | 4 | 5 | 5 | 2 | 1 | 5 | 0 | 2 | 0 | 1 | 1 | 3.0 | 0.7 | 2026-12-08 |
 
 ## If the company quits tomorrow
 
@@ -88,6 +89,7 @@ Columns follow the questions above. The averages are the ones the map on the pag
 - [Is Claude private?](https://isitprivate.ai/claude)
 - [Is Grok private?](https://isitprivate.ai/grok)
 - [Is DeepSeek private?](https://isitprivate.ai/deepseek)
+- [Is Nodecode private?](https://isitprivate.ai/nodecode)
 
 ## More
 

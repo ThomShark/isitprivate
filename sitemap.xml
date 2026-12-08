@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://isitprivate.ai/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://isitprivate.ai/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://isitprivate.ai/zerosignal</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://isitprivate.ai/morpheus</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://isitprivate.ai/libertai</loc><lastmod>2026-10-22</lastmod></url>
@@ -23,4 +23,5 @@
   <url><loc>https://isitprivate.ai/claude</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://isitprivate.ai/grok</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://isitprivate.ai/deepseek</loc><lastmod>2026-10-22</lastmod></url>
+  <url><loc>https://isitprivate.ai/nodecode</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>
