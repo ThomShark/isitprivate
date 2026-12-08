@@ -1,6 +1,6 @@
 # isitprivate.ai
 
-The Private AI Landscape: 25 private AI setups scored on 11 questions about who can tie a prompt to you and who can take the service away. Made by TxnLab, which also makes ZeroSignal, one of the setups scored on the page.
+The Private AI Landscape: 26 private AI setups scored on 11 questions about who can tie a prompt to you and who can take the service away. Made by TxnLab, which also makes ZeroSignal, one of the setups scored on the page.
 
 It's a plain static site: no build on deploy, no dependencies and no third-party requests. Visits are counted with Vercel Web Analytics, which sets no cookies and loads from the site's own domain, so there's no cookie banner. One script, `build.mjs`, writes the data into static files so search engines and AI crawlers that don't run JavaScript still see every score. Its output is committed.
 
